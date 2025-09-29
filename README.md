@@ -2,7 +2,7 @@
 
 Este proyecto es una aplicación web sencilla desarrollada con JavaScript utilizando el patrón **Modelo-Vista-Controlador (MVC)**.
 
-## 🔧 Tecnologías utilizadas
+##  Tecnologías utilizadas
 
 - HTML5
 - CSS3
@@ -11,5 +11,5 @@ Este proyecto es una aplicación web sencilla desarrollada con JavaScript utiliz
 - Fetch API
 - [JSONPlaceholder](https://jsonplaceholder.typicode.com/users) como fuente de datos
 
-## 📁 Estructura
+## Estructura
 
